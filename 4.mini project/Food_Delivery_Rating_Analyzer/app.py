@@ -34,7 +34,7 @@ if not api_key:
     st.error("Groq API key not found. Please check your .env file.")
     st.stop()
 
-client = Groq(api_key=api_key)
+client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 MODEL = "openai/gpt-oss-120b"
 
 # ---------------- REQUIRED COLUMNS ----------------
